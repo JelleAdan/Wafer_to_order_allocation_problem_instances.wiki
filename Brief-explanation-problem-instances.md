@@ -18,7 +18,7 @@ Followed by the following column headers:
 
 `WaferType,QtyNeeded,FeasibleClasses,,,,,,`
 
-Followed by values (for example):
+Followed by multiple lines with values that look like (for example):
 
 `331202387691,238589,20,23,,,,,`
 
@@ -30,6 +30,6 @@ Similarly, followed by some column headers:
 
 `WaferType,ID,QtyTotal,Qty20,Qty21,Qty22,Qty23,Qty24,Qty25`
 
-Followed by values (for example):
+Followed by multiple lines with values that look like (for example):
 
 `331202387691,W95Y3W05,170028,0,0,0,170028,0,0`
