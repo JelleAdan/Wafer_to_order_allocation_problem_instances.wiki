@@ -20,7 +20,7 @@ Followed by the following column headers:
 
 Followed by multiple lines with values that look like (for example):
 
-`331202387691,238589,20,23,,,,,`
+`64,715767,20,23,,,,,`
 
 After the bin table, the table that contains the wafers starts with:
 
@@ -32,4 +32,4 @@ Similarly, followed by some column headers:
 
 Followed by multiple lines with values that look like (for example):
 
-`331202387691,W95Y3W05,170028,0,0,0,170028,0,0`
+`64,YUY3W05,510084,0,0,0,510084,0,0`
